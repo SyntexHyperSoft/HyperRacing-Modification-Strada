@@ -1,0 +1,6 @@
+HyperRacing это модификация игры Strada с улучшенной оптимизацией и новыми возможностями 
+Владелец форка:
+Telegram:MrFeast_Official
+Студия разработки форка:SyntaxHyperSoft
+
+оригенальный владелец+исходный код:https://github.com/Leonxlnx/Strada?utm_source=chatgpt.com
